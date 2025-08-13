@@ -14,9 +14,6 @@
 * [Bonus](#bonus)
 * [Extras](#extras)
 * [Gameplay](#gameplay)
-* [Installation](#installation)
-* [References](#references)
-* [Summary](#summary)
 
 ## Introduction
 
